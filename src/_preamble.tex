@@ -1,24 +1,25 @@
 \PassOptionsToPackage{top=1.2cm,bottom=2.5cm,left=2.5cm,right=2.5cm}{geometry}
 \documentclass[a4paper,10pt,xelatex,ja=standard]{bxjsarticle}
-\usepackage{titling,titlesec}
+\usepackage{amsmath,titling,titlesec}
 
 \renewcommand{\maketitle}{%
   \begin{center}{\fontsize{14}{17}\selectfont\bfseries\thetitle}\end{center}%
   \vspace{1.5em}%
   \begin{flushright}%
-    {\fontsize{11}{13}\selectfont\theauthor\par\vspace{0.5em}}%
-    {\fontsize{10}{12}\selectfont\thedate}%
+    {\fontsize{11}{12}\selectfont\theauthor\par\vspace{0.5em}}%
+    {\fontsize{11}{12}\selectfont\thedate}%
   \end{flushright}%
   \vspace{2.5em}%
 }
 
-\titleformat*{\section}{\fontsize{12}{14}\selectfont\bfseries}
-\titleformat*{\subsection}{\fontsize{11}{13}\selectfont\bfseries}
+\setcounter{secnumdepth}{0}
+\titleformat{\section}{\fontsize{12}{14}\selectfont\bfseries}{}{0pt}{}
+\titleformat{\subsection}{\fontsize{11}{13}\selectfont\bfseries}{}{0pt}{}
 \titlespacing*{\section}{0pt}{2.5ex plus .2ex minus .2ex}{1ex plus .1ex}
 \titlespacing*{\subsection}{0pt}{2ex plus .2ex minus .2ex}{0.8ex plus .1ex}
 
 \title{レポート}
-\author{Crysta}
+\author{crysta}
 \date{\today}
 
 \begin{document}
